@@ -1,3 +1,3 @@
-# [Analyseren](https://github.com/Duneyasaleh/your-tribe-squad-page/wiki/Analyseren)
+## [Analyseren](https://github.com/Duneyasaleh/your-tribe-squad-page/wiki/Analyseren)
 
-# [Ontwerpen](https://github.com/Duneyasaleh/your-tribe-squad-page/wiki/Ontwerpen)
+## [Ontwerpen](https://github.com/Duneyasaleh/your-tribe-squad-page/wiki/Ontwerpen)
